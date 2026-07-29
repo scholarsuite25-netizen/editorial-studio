@@ -1,0 +1,30 @@
+{
+  "__version": 1,
+  "collections": {
+    "users": {
+      "__doc": {
+        "displayName": "string?",
+        "email": "string?",
+        "createdAt": "timestamp"
+      }
+    },
+    "documents": {
+      "__doc": {
+        "userId": "string",
+        "title": "string",
+        "masthead": "string",
+        "accentColor": "string",
+        "layout": "string",
+        "articles": "array",
+        "updatedAt": "timestamp",
+        "createdAt": "timestamp"
+      },
+      "__rules": {
+        "read": "request.auth != null && request.auth.uid == resource.data.userId",
+        "create": "request.auth != null && request.auth.uid == request.resource.data.userId",
+        "update": "request.auth != null && request.auth.uid == resource.data.userId && request.auth.uid == request.resource.data.userId",
+        "delete": "request.auth != null && request.auth.uid == resource.data.userId"
+      }
+    }
+  }
+}

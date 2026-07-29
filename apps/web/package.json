@@ -1,0 +1,36 @@
+{
+  "name": "newsletter-builder",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "docx": "^9.7.1",
+    "framer-motion": "^12.43.0",
+    "lucide-react": "^1.27.0",
+    "mammoth": "^1.12.0",
+    "next": "14.2.3",
+    "pdfkit": "^0.19.1",
+    "react": "^18",
+    "react-dom": "^18",
+    "recharts": "^3.10.1",
+    "socket.io-client": "^4.8.3",
+    "zustand": "^5.0.14"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "autoprefixer": "^10.0.1",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.3",
+    "postcss": "^8",
+    "tailwindcss": "^3.3.0",
+    "typescript": "^5"
+  }
+}
