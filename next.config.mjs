@@ -1,6 +1,11 @@
-import type {NextConfig} from 'next';
+import path from 'path';
+import { fileURLToPath } from 'url';
 
-const nextConfig: NextConfig = {
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+/** @type {import('next').NextConfig} */
+const nextConfig = {
   reactStrictMode: true,
   eslint: {
     ignoreDuringBuilds: true,
@@ -20,6 +25,9 @@ const nextConfig: NextConfig = {
   },
   output: 'standalone',
   webpack: (config, {dev}) => {
+    // Explicit alias to fix @/ path resolution
+    config.resolve.alias['@'] = path.resolve(__dirname);
+
     if (dev && process.env.DISABLE_HMR === 'true') {
       config.watchOptions = {
         ignored: /.*/,
@@ -28,4 +36,5 @@ const nextConfig: NextConfig = {
     return config;
   },
 };
+
 export default nextConfig;
