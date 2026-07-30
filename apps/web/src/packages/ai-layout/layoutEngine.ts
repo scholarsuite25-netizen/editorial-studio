@@ -1,4 +1,4 @@
-import { Article, LayoutResult, LayoutPage } from "./types";
+// types omitted
 
 export function generateLayout(articles: any[], settings: any) {
   return {

@@ -4,7 +4,7 @@ import { generateLayout } from "../../../packages/ai-layout/layoutEngine";
 export async function POST(req: Request) {
   try {
     const { content, images, branding } = await req.json();
-    const layout = await generateLayout(content, images, branding);
+    const layout = await generateLayout(content, { images, branding });
 
     return NextResponse.json(layout);
   } catch (error) {

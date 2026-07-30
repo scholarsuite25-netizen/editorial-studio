@@ -28,10 +28,10 @@ export async function POST(req: Request) {
       })
     };
 
-    const result = await mammoth.extractRawText({ buffer }, options);
-    const text = result.value;
+    const result = await mammoth.convertToHtml({ buffer }, options);
+    const text = result.value; // convertToHtml returns HTML string as value
 
-    const layout = await generateLayout(text, images, {});
+    const layout = await generateLayout([text], { images });
 
     return NextResponse.json({ layout });
   } catch (error) {

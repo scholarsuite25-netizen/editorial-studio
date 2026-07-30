@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { PenTool, Twitter, Github, Linkedin } from "lucide-react";
+import { PenTool, Globe, Mail, Phone } from "lucide-react";
 
 export function Footer() {
   return (
@@ -18,13 +18,13 @@ export function Footer() {
             </p>
             <div className="mt-6 flex gap-4">
               <a href="#" className="text-gray-400 hover:text-white transition-colors">
-                <Twitter size={20} />
+                <Globe size={20} />
               </a>
               <a href="#" className="text-gray-400 hover:text-white transition-colors">
-                <Github size={20} />
+                <Mail size={20} />
               </a>
               <a href="#" className="text-gray-400 hover:text-white transition-colors">
-                <Linkedin size={20} />
+                <Phone size={20} />
               </a>
             </div>
           </div>

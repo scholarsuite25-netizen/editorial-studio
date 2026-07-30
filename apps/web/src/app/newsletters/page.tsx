@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import CanvasEditor from "../../../../components/CanvasEditor";
+import CanvasEditor from "../../components/CanvasEditor";
 import { LayersPanel } from "../../components/ui/LayersPanel";
 import { useEditorStore } from "../../store/editorStore";
 import { Undo2, Redo2, Plus, Type, Image as ImageIcon, BoxSelect } from "lucide-react";
